@@ -1,0 +1,14 @@
+{
+  "name": "feishu-bridge",
+  "version": "1.0.0",
+  "description": "Standalone Feishu bridge for Antigravity Remote Control — relays messages between Feishu group and IDE via plugin API",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js",
+    "stop": "kill $(cat /tmp/feishu-bridge.pid 2>/dev/null) 2>/dev/null; echo 'stopped'"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.46.1",
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "feishu": {
+    "appId": "cli_xxxxxxxxxxxx",
+    "appSecret": "your_app_secret_here",
+    "chatId": "oc_xxxxxxxxxxxx"
+  },
+  "proxy": {
+    "url": "http://localhost:3500",
+    "authKey": ""
+  },
+  "cascade": {
+    "softLimit": 30,
+    "autoCreate": true
+  }
+}
